@@ -1,0 +1,6 @@
+{
+  "name": "Theological Intelligence & Bible Research Studio",
+  "description": "An advanced theological research, scripture analysis, sermon preparation, and original language study suite driven by contextual AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
